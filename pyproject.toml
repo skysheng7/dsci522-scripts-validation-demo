@@ -1,0 +1,12 @@
+[project]
+name = "dsci522-scripts-validation-demo"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "click==8.5.1",
+    "pandas==3.1.1",
+    "pandera==0.36.0",
+]
+
+[tool.uv]
+add-bounds = "exact"
